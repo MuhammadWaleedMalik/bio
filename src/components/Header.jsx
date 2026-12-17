@@ -6,7 +6,7 @@ import { Menu, X, User, LogOut, Home, Info, DollarSign, Mail } from 'lucide-reac
 import { useAuth } from '@/contexts/AuthContext';
 import { WEBSITE } from '@/utils/websiteInfo';
 import LanguageSwitcher from './LanguageSwitcher';
-import logo from '../assets/images/logo.png';
+const logo = "/site-media/0488280a0f-logo.png";
 
 // Array of colorful background gradients
 const BACKGROUNDS = [

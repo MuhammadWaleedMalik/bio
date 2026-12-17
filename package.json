@@ -4,10 +4,11 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build --webpack",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "start": "next start --hostname 127.0.0.1"
   },
   "dependencies": {
     "@stripe/react-stripe-js": "^3.5.1",
@@ -24,7 +25,9 @@
     "react-i18next": "^14.0.0",
     "react-icons": "^5.0.1",
     "react-router-dom": "^6.22.1",
-    "recharts": "^2.15.1"
+    "recharts": "^2.15.1",
+    "next": "16.5.3",
+    "mongodb": "7.10.1"
   },
   "devDependencies": {
     "@types/react": "^18.2.43",
@@ -39,6 +42,7 @@
     "postcss": "^8.4.32",
     "tailwindcss": "^3.4.0",
     "typescript": "^5.2.2",
-    "vite": "^5.0.8"
+    "vite": "^5.0.8",
+    "@types/node": "^22.0.0"
   }
 }

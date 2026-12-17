@@ -2,20 +2,20 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { AuthProvider } from './contexts/AuthContext';
 import Header from './components/Header';
 import Footer from './components/Footer';
-import Home from './pages/Home';
-import About from './pages/About';
-import Login from './pages/Login';
-import Signup from './pages/Signup';
-import Pricing from './pages/Pricing';
-import Contact from './pages/Contact';
-import Privacy from './pages/Privacy';
-import Cookies from './pages/Cookies';
+import Home from './views/Home';
+import About from './views/About';
+import Login from './views/Login';
+import Signup from './views/Signup';
+import Pricing from './views/Pricing';
+import Contact from './views/Contact';
+import Privacy from './views/Privacy';
+import Cookies from './views/Cookies';
 import './utils/colors.css';
 import './i18n';
 import ProtectedRouteWrapper from './components/ProtectedRoutesWrapper';
-import TermsAndConditions from './pages/Terms';
+import TermsAndConditions from './views/Terms';
 
-import Article from './pages/Functionalities/Article';
+import Article from './views/Functionalities/Article';
 
 
 

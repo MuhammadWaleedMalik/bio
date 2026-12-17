@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import logo from '../assets/images/logo.png';
+const logo = "/site-media/0488280a0f-logo.png";
 import { WEBSITE } from '@/utils/websiteInfo';
 
 const Footer = () => {

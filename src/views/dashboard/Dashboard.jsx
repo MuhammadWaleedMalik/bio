@@ -8,7 +8,7 @@ import {
   FaDollarSign 
 } from "react-icons/fa";
 
-const API_URL = import.meta.env.VITE_REACT_APP_API_URL;
+const API_URL = process.env.NEXT_PUBLIC_REACT_APP_API_URL;
 
 const Dashboard = () => {
   const [dashboardData, setDashboardData] = useState(null);

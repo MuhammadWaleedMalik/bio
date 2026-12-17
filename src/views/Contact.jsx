@@ -93,7 +93,7 @@ const ContactUs = () => {
               <Mail size={28} className="text-blue-600" />
               <div>
                 <h3 className="text-lg font-semibold text-gray-800">Email</h3>
-                <p className="text-gray-600">support@cinestream.com</p>
+                <p className="text-gray-600">siphbiohome@info.com</p>
               </div>
             </motion.div>
             <motion.div
@@ -103,7 +103,7 @@ const ContactUs = () => {
               <Phone size={28} className="text-blue-600" />
               <div>
                 <h3 className="text-lg font-semibold text-gray-800">Phone</h3>
-                <p className="text-gray-600">+1 (800) 123-4567</p>
+                <p className="text-gray-600">12345678</p>
               </div>
             </motion.div>
             <motion.div
